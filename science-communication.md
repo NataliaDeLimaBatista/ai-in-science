@@ -1,3 +1,5 @@
+[English](science-communication.md) | [🇧🇷 Português (Brasil)](science-communication.pt-BR.md)
+
 # Science Communication
 
 How AI affects the way people encounter, understand, and trust scientific information.
@@ -11,3 +13,6 @@ How AI affects the way people encounter, understand, and trust scientific inform
 ## Accessibility
 
 - [How Generative AI Supports Accessibility](https://www.nature.com/articles/d41586-024-01003-w)
+
+
+[Study guide](README.md)

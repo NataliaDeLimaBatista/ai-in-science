@@ -1,3 +1,5 @@
+[English](writing-and-peer-review.md) | [🇧🇷 Português (Brasil)](writing-and-peer-review.pt-BR.md)
+
 # Writing and Peer Review
 
 Studies, editorials, and reporting about AI in academic writing and publishing.
@@ -38,3 +40,6 @@ Studies, editorials, and reporting about AI in academic writing and publishing.
 - [The Markdown Guide](https://www.markdownguide.org)
 - [The LaTeX Project — Introduction](https://www.latex-project.org/about/)
 - [Overleaf — “Learn LaTeX in 30 minutes](https://pt.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
+
+
+[Study guide](README.md)

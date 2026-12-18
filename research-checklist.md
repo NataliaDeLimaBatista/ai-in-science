@@ -1,3 +1,5 @@
+[English](research-checklist.md) | [🇧🇷 Português (Brasil)](research-checklist.pt-BR.md)
+
 # Checklist for AI Use in Research
 
 Use this checklist when planning, conducting, or reporting AI-assisted research.
@@ -13,3 +15,6 @@ Use this checklist when planning, conducting, or reporting AI-assisted research.
 - [ ] Have I reviewed the full content, and can I take responsibility for it?
 
 Researchers remain responsible for the work. Verify outputs, protect sensitive information, document procedures, and explain where AI contributed.
+
+
+[Study guide](README.md)

@@ -1,23 +1,28 @@
+[English](README.md) | [🇧🇷 Português (Brasil)](README.pt-BR.md)
+
+![Natália · BR → Shanghai](signal.svg)
+
 # AI in Science
 
-Readings and practical references on using AI in research, scientific writing, peer review, and science communication.
+Separate observation from causal inference.
 
-## Start here
+Beginner · No installation. Use paper or a text editor.
 
-Begin with *Ten Simple Rules for Optimal and Careful Use of Generative AI in Science*. Use the checklist when planning or documenting AI use in a research project.
+**[Try the exercise and check the worked answer](exercise.md)**
 
-## What’s inside
+## Reading path
 
-- [Research and discovery](research-and-discovery.md) — Research articles, case studies, and perspectives
-- [Writing and peer review](writing-and-peer-review.md) — Academic integrity, author voice, peer review, and publication news
-- [Science communication](science-communication.md) — Public understanding, accessibility, and trust
-- [Publishing policies and reporting](publishing-policies.md) — Guidance from publishers, journals, and research organizations
-- [Research checklist](research-checklist.md) — Questions for planning, verification, documentation, and disclosure
+Read Ten Simple Rules for Optimal and Careful Use of Generative AI in Science. Check your journal’s policy and record each use and verification step.
 
-## Add a reference
+- [Publishing Policies and Reporting](publishing-policies.md)
+- [Research and Discovery](research-and-discovery.md)
+- [Checklist for AI Use in Research](research-checklist.md)
+- [Science Communication](science-communication.md)
+- [Writing and Peer Review](writing-and-peer-review.md)
 
-Add the title and a link to the original source in the relevant file. A sentence about what you learned or why it’s worth reading makes a new article or resource easier to revisit.
 
-<!--
-- [Title](https://example.com) — Why it’s worth reading.
--->
+## Contribute
+
+Open a pull request with both languages, the original source and a test case. Remove personal data from examples.
+
+[Next · prompt-engineering](https://github.com/NataliaDeLimaBatista/prompt-engineering/blob/main/README.md)

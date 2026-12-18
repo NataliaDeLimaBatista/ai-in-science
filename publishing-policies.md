@@ -1,3 +1,5 @@
+[English](publishing-policies.md) | [🇧🇷 Português (Brasil)](publishing-policies.pt-BR.md)
+
 # Publishing Policies and Reporting
 
 Use the original guidance from your target journal or institution when preparing a submission.
@@ -25,3 +27,6 @@ Use the original guidance from your target journal or institution when preparing
 - [UNESP Resolution No. 13 of April 22, 2025](https://www.doe.sp.gov.br/executivo/universidade-estadual-paulista/resolucao-unesp-n-13-de-22-de-abril-de-2025-20250515114532201079255)
 - [UNESP Ordinance No. 125 of September 15, 2025](https://www.foar.unesp.br/Home/Pos-Graduacao/LatoSensu/Odontologia/regulamentacaoeformularios/portaria-unesp-n-125---15_09_2025.pdf)
 - [Student AI Guidelines](https://my.unswcollege.edu.au/student-support/student-ai-guidelines)
+
+
+[Study guide](README.md)
